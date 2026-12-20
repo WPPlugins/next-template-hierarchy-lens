@@ -1,0 +1,334 @@
+# Copyright (C) 2026 NExT-Season
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-14T01:58:55+00:00\n"
+"Project-Id-Version: NExT Template Hierarchy Lens 0.4.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/NExT-template-hierarchy-lens\n"
+"X-Domain: next-template-hierarchy-lens\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: next-template-hierarchy-lens.php:3
+msgid "NExT Template Hierarchy Lens"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: next-template-hierarchy-lens.php:4
+msgid "https://github.com/AtsushiA/NExT-Template-Hierarchy-Lens"
+msgstr ""
+
+#. Description of the plugin
+#: next-template-hierarchy-lens.php:5
+msgid "Visualize the template hierarchy as a tree, in the Site Editor and on its own screen, with badges and a filter for customized templates and template parts, and show the template of public pages in the admin bar."
+msgstr ""
+
+#. Author of the plugin
+#: next-template-hierarchy-lens.php:9
+msgid "NExT-Season"
+msgstr ""
+
+#. Author URI of the plugin
+#: next-template-hierarchy-lens.php:10
+msgid "https://next-season.net"
+msgstr ""
+
+#: includes/class-ntmhl-admin-bar.php:233
+msgid "View in the template hierarchy screen"
+msgstr ""
+
+#. translators: %s: File name of a PHP template, e.g. "single.php".
+#: includes/class-ntmhl-admin-bar.php:254
+#, php-format
+msgid "PHP template: %s"
+msgstr ""
+
+#. translators: %s: Title of a template, e.g. "Single Posts".
+#: includes/class-ntmhl-admin-bar.php:261
+#, php-format
+msgid "Template: %s"
+msgstr ""
+
+#. translators: 1: "Template: …" label of the admin bar. 2: Customization status, e.g. "Customized".
+#. translators: 1: Post type label, e.g. "News". 2: Post type name, e.g. "news".
+#: includes/class-ntmhl-admin-bar.php:268
+#: includes/class-ntmhl-hierarchy-builder.php:228
+#, php-format
+msgid "%1$s (%2$s)"
+msgstr ""
+
+#: includes/class-ntmhl-admin-bar.php:300
+#: includes/class-ntmhl-admin-page.php:323
+msgid "Template"
+msgstr ""
+
+#: includes/class-ntmhl-admin-bar.php:310
+msgid "Replaced with the template_include filter"
+msgstr ""
+
+#: includes/class-ntmhl-admin-bar.php:346
+msgid "Order of use"
+msgstr ""
+
+#: includes/class-ntmhl-admin-bar.php:354
+msgid "Exists:"
+msgstr ""
+
+#: includes/class-ntmhl-admin-bar.php:354
+msgid "Not created:"
+msgstr ""
+
+#: includes/class-ntmhl-admin-bar.php:358
+msgid "In use"
+msgstr ""
+
+#. translators: %s: Number of template parts.
+#: includes/class-ntmhl-admin-bar.php:388
+#, php-format
+msgid "Template parts (%s)"
+msgstr ""
+
+#: includes/class-ntmhl-admin-bar.php:400
+#: includes/class-ntmhl-admin-bar.php:446
+msgid "Not found"
+msgstr ""
+
+#. translators: %s: Number of patterns.
+#: includes/class-ntmhl-admin-bar.php:434
+#, php-format
+msgid "Patterns (%s)"
+msgstr ""
+
+#. translators: %s: Area of a template part, e.g. "Header".
+#: includes/class-ntmhl-admin-bar.php:537
+#, php-format
+msgid "(%s)"
+msgstr ""
+
+#: includes/class-ntmhl-admin-bar.php:565
+msgid "Source: theme file"
+msgstr ""
+
+#. translators: %s: Name of the plugin that registered a template.
+#: includes/class-ntmhl-admin-bar.php:574
+#, php-format
+msgid "Source: plugin %s"
+msgstr ""
+
+#: includes/class-ntmhl-admin-bar.php:580
+msgid "Source: database"
+msgstr ""
+
+#. translators: 1: Name of the active theme. 2: Name of its parent theme.
+#: includes/class-ntmhl-admin-bar.php:640
+#, php-format
+msgid "Theme: %1$s (child theme of %2$s)"
+msgstr ""
+
+#. translators: %s: Name of the active theme.
+#: includes/class-ntmhl-admin-bar.php:648
+#, php-format
+msgid "Theme: %s"
+msgstr ""
+
+#: includes/class-ntmhl-admin-page.php:73
+#: includes/class-ntmhl-admin-page.php:74
+#: includes/class-ntmhl-admin-page.php:220
+#: includes/class-ntmhl-entity-fields.php:106
+#: includes/class-ntmhl-view-config.php:166
+msgid "Template hierarchy"
+msgstr ""
+
+#: includes/class-ntmhl-admin-page.php:222
+msgid "Open in the Site Editor"
+msgstr ""
+
+#: includes/class-ntmhl-admin-page.php:229
+msgid "Templates are arranged in the order WordPress uses them instead of a template that does not exist."
+msgstr ""
+
+#: includes/class-ntmhl-admin-page.php:230
+msgid "Templates are arranged by the post type and the screen they are for."
+msgstr ""
+
+#: includes/class-ntmhl-admin-page.php:251
+msgid "Logical tree"
+msgstr ""
+
+#: includes/class-ntmhl-admin-page.php:252
+msgid "Fallback order"
+msgstr ""
+
+#: includes/class-ntmhl-admin-page.php:273
+msgid "Hide missing templates"
+msgstr ""
+
+#: includes/class-ntmhl-admin-page.php:274
+msgid "Show missing templates"
+msgstr ""
+
+#. translators: 1: Number of templates. 2: Number of them that do not exist.
+#: includes/class-ntmhl-admin-page.php:301
+#, php-format
+msgid "%1$s template (%2$s not created)"
+msgid_plural "%1$s templates (%2$s not created)"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: Number of templates.
+#: includes/class-ntmhl-admin-page.php:307
+#, php-format
+msgid "%s template"
+msgid_plural "%s templates"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-ntmhl-admin-page.php:324
+#: includes/class-ntmhl-admin-page.php:382
+#: includes/class-ntmhl-entity-fields.php:159
+msgid "Customization"
+msgstr ""
+
+#: includes/class-ntmhl-admin-page.php:325
+#: includes/class-ntmhl-admin-page.php:384
+msgid "Used instead"
+msgstr ""
+
+#: includes/class-ntmhl-admin-page.php:354
+msgid "No templates found."
+msgstr ""
+
+#. translators: %d: Level in the template hierarchy, 1 for the top.
+#: includes/class-ntmhl-admin-page.php:405
+#: assets/js/template-fields.js:265
+#, js-format,php-format
+msgid "Hierarchy level %d"
+msgstr ""
+
+#: includes/class-ntmhl-admin-page.php:423
+msgid "Not created"
+msgstr ""
+
+#. translators: Separator of a list of post types, e.g. "Posts, News".
+#: includes/class-ntmhl-admin-page.php:465
+#: assets/js/template-fields.js:194
+msgid ", "
+msgstr ""
+
+#. translators: 1: Post types, e.g. "Posts, News, Events". 2: Number of other post types.
+#: includes/class-ntmhl-admin-page.php:473
+#: assets/js/template-fields.js:203
+#, js-format,php-format
+msgid "%1$s and %2$d more"
+msgid_plural "%1$s and %2$d more"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: Post types a taxonomy belongs to, e.g. "Posts, News".
+#: includes/class-ntmhl-admin-page.php:485
+#: assets/js/template-fields.js:222
+#, js-format,php-format
+msgid "Related: %s"
+msgstr ""
+
+#. translators: %s: Templates in the order WordPress looks for them, e.g. "taxonomy-genre ✓ › taxonomy ✗ › archive ✓".
+#: includes/class-ntmhl-admin-page.php:536
+#: assets/js/template-fields.js:360
+#, js-format,php-format
+msgid "Order of use (✓ exists, ✗ not created): %s"
+msgstr ""
+
+#: includes/class-ntmhl-entity-fields.php:117
+msgid "Group"
+msgstr ""
+
+#: includes/class-ntmhl-entity-fields.php:129
+msgid "Fallback"
+msgstr ""
+
+#: includes/class-ntmhl-entity-fields.php:130
+msgid "The template WordPress uses instead when this one does not exist."
+msgstr ""
+
+#: includes/class-ntmhl-entity-fields.php:179
+msgid "Unchanged (theme)"
+msgstr ""
+
+#: includes/class-ntmhl-entity-fields.php:180
+msgid "Unchanged (plugin)"
+msgstr ""
+
+#: includes/class-ntmhl-entity-fields.php:181
+#: includes/class-ntmhl-view-config.php:143
+msgid "Customized"
+msgstr ""
+
+#: includes/class-ntmhl-entity-fields.php:182
+msgid "Created by user"
+msgstr ""
+
+#: includes/class-ntmhl-hierarchy-builder.php:206
+msgid "Site-wide"
+msgstr ""
+
+#: includes/class-ntmhl-hierarchy-builder.php:209
+msgid "Posts"
+msgstr ""
+
+#: includes/class-ntmhl-hierarchy-builder.php:212
+msgid "Pages"
+msgstr ""
+
+#: includes/class-ntmhl-hierarchy-builder.php:215
+msgid "Shared taxonomies"
+msgstr ""
+
+#: includes/class-ntmhl-hierarchy-builder.php:218
+msgid "Custom templates"
+msgstr ""
+
+#: includes/class-ntmhl-hierarchy-builder.php:234
+msgid "Other"
+msgstr ""
+
+#: includes/class-ntmhl-plugin.php:69
+msgid "NExT Template Hierarchy Lens requires WordPress 7.2 or later. The plugin does nothing on this site until WordPress is updated."
+msgstr ""
+
+#: includes/class-ntmhl-rest.php:173
+msgid "Customization status, added by NExT Template Hierarchy Lens."
+msgstr ""
+
+#: includes/class-ntmhl-rest.php:198
+msgid "Customization status and position in the template hierarchy, added by NExT Template Hierarchy Lens."
+msgstr ""
+
+#. translators: %s: Post type label, e.g. "News".
+#: includes/class-ntmhl-template-tree.php:443
+#, php-format
+msgid "Archive: %s"
+msgstr ""
+
+#. translators: %s: Singular post type label, e.g. "News item".
+#: includes/class-ntmhl-template-tree.php:453
+#, php-format
+msgid "Single item: %s"
+msgstr ""
+
+#. translators: %s: Date and time of the last change.
+#: assets/js/template-fields.js:129
+#, js-format
+msgid "Last modified: %s"
+msgstr ""
+
+#. translators: %s: Slug of a template that does not exist, e.g. "archive-news".
+#: assets/js/template-fields.js:247
+#, js-format
+msgid "(not created) %s"
+msgstr ""

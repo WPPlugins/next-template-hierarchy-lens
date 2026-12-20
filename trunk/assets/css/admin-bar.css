@@ -1,0 +1,107 @@
+/**
+ * The template of a public page in the admin bar, by NExT Template
+ * Hierarchy Lens (SPEC F7, 6.4). Loaded on the public pages that show it.
+ */
+
+/* Long dropdowns scroll inside the dropdown. */
+#wpadminbar #wp-admin-bar-ntmhl-current-template > .ab-sub-wrapper {
+	max-height: calc(100vh - 32px);
+	overflow-y: auto;
+	overscroll-behavior: contain;
+}
+
+/* Sections, separated by a line. */
+#wpadminbar .quicklinks .ntmhl-admin-bar__section + .ntmhl-admin-bar__section {
+	border-top: 1px solid #3c434a;
+}
+
+/* Headings: not links, muted. */
+#wpadminbar .quicklinks .menupop ul li.ntmhl-admin-bar__heading > .ab-item {
+	height: auto;
+	padding-top: 6px;
+	color: #a7aaad;
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 1.8;
+}
+
+#wpadminbar .ntmhl-admin-bar__item > .ab-item {
+	padding-inline-start: 18px;
+}
+
+#wpadminbar .ntmhl-admin-bar__title {
+	color: inherit;
+}
+
+/* Slugs and paths: monospace. */
+#wpadminbar .ntmhl-admin-bar__code {
+	padding: 0;
+	background: none;
+	color: inherit;
+	font-family: Menlo, Consolas, Monaco, monospace;
+	font-size: 12px;
+	opacity: 0.85;
+}
+
+/* Paths of pattern files, on a line of their own. */
+#wpadminbar .quicklinks .menupop ul li.has-path > .ab-item {
+	height: auto;
+	padding-top: 3px;
+	padding-bottom: 3px;
+}
+
+/* `#wpadminbar *` sets the line height of every element. */
+#wpadminbar .quicklinks .menupop ul li.has-path > .ab-item,
+#wpadminbar .quicklinks .menupop ul li.has-path > .ab-item * {
+	line-height: 1.6;
+}
+
+#wpadminbar .ntmhl-admin-bar__path {
+	display: block;
+	padding-inline-start: 12px;
+}
+
+/* ✓ and ✗ of the order of use. */
+#wpadminbar .ntmhl-admin-bar__mark {
+	display: inline-block;
+	width: 1.2em;
+	color: #68de7c;
+}
+
+#wpadminbar .is-missing .ntmhl-admin-bar__mark {
+	color: #a7aaad;
+}
+
+#wpadminbar .ntmhl-admin-bar__item.is-missing > .ab-item {
+	color: #a7aaad;
+}
+
+/* Status and other labels: text, with a color matching the admin bar. */
+#wpadminbar .ntmhl-admin-bar__label {
+	display: inline-block;
+	margin-inline-start: 4px;
+	padding: 0 6px;
+	border: 1px solid currentColor;
+	border-radius: 2px;
+	font-size: 11px;
+	line-height: 16px;
+	vertical-align: 1px;
+}
+
+#wpadminbar .ntmhl-admin-bar__label.is-customized {
+	color: #f2d675;
+}
+
+#wpadminbar .ntmhl-admin-bar__label.is-user {
+	color: #72aee6;
+}
+
+#wpadminbar .ntmhl-admin-bar__label.is-used {
+	border-color: #68de7c;
+	color: #68de7c;
+}
+
+#wpadminbar .ntmhl-admin-bar__label.is-missing {
+	border-style: dashed;
+	color: #a7aaad;
+}
